@@ -1,0 +1,12 @@
+// Landing page and direct EXE download at https://nuchemweber.com/smartonlineonly
+// Deploy: cd site && npx wrangler deploy
+{
+  "name": "smart-online-only-site",
+  "compatibility_date": "2026-11-01",
+  "routes": [{ "pattern": "nuchemweber.com/smartonlineonly*", "zone_name": "nuchemweber.com" }],
+  "assets": {
+    "directory": "../docs",
+    "base_path": "/smartonlineonly",
+    "html_handling": "auto-trailing-slash"
+  }
+}

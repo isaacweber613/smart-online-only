@@ -1,0 +1,5 @@
+dist/
+docs/*.exe
+site/.wrangler/
+*.log
+*.tmp
