@@ -47,6 +47,10 @@ Outputs `dist\SmartOnlineOnly.exe` (~61 KB) and `dist\SHA256SUMS.txt`.
 - `--run-once [--out path]`: run once headless and exit.
 - `--uninstall`: remove startup entry, settings, and per-user install folder.
 
+## Maintainer handover guide
+
+For architecture diagrams, codebase reference, safety invariants, release steps, and roadmap, see [`docs/bus-guide/README.md`](docs/bus-guide/README.md).
+
 ## License
 
 MIT
